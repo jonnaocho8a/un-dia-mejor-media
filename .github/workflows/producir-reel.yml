@@ -7,38 +7,27 @@ on:
     - cron: "0 13 * * *"
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
+  contents: write
 
 jobs:
-  render-and-publish:
+  build-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Obtener código
+      - name: Checkout
         uses: actions/checkout@v4
-      - name: Instalar herramientas
+
+      - name: Install dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
           python -m pip install --upgrade pip
           pip install pillow
-      - name: Generar video original
-        run: |
-          mkdir -p site/videos
-          python scripts/build_reel.py
-      - name: Cargar sitio en Pages
-        uses: actions/upload-pages-artifact@v3
+
+      - name: Run build script
+        run: python scripts/build_reel.py
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: site
-      - name: Publicar sitio
-        id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
