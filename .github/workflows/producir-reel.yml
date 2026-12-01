@@ -2,6 +2,11 @@ name: Producir Reel diario
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_reel.py"
+      - ".github/workflows/producir-reel.yml"
   schedule:
     # 07:00 America/El_Salvador = 13:00 UTC
     - cron: "0 13 * * *"
