@@ -1,7 +1,11 @@
 1
-00:00:00,000 --> 00:00:02,799
+00:00:00,000 --> 00:00:02,952
 No necesitas resolver toda tu vida hoy.
 
 2
-00:00:02,799 --> 00:00:09,595
-Elige una tarea pequeña, hazla bien y permite que ese avance te recuerde que sí puedes seguir.
+00:00:02,952 --> 00:00:10,544
+A veces basta con ordenar una pendiente, hacer esa llamada que has postergado o terminar una tarea pequeña.
+
+3
+00:00:10,544 --> 00:00:19,402
+Cuando concentras tu energía en el paso que sí puedes dar, recuperas claridad y avanzas sin exigirte tener todas las respuestas.
