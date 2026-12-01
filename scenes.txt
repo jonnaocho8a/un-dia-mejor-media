@@ -1,0 +1,5 @@
+file '/home/runner/work/un-dia-mejor-media/un-dia-mejor-media/site/frames/scene-01.png'
+duration 2.799
+file '/home/runner/work/un-dia-mejor-media/un-dia-mejor-media/site/frames/scene-02.png'
+duration 6.797
+file '/home/runner/work/un-dia-mejor-media/un-dia-mejor-media/site/frames/scene-02.png'
