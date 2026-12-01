@@ -1,0 +1,44 @@
+name: Producir Reel diario
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 07:00 America/El_Salvador = 13:00 UTC
+    - cron: "0 13 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  render-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@v4
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+          python -m pip install --upgrade pip
+          pip install pillow
+      - name: Generar video original
+        run: |
+          mkdir -p site/videos
+          python scripts/build_reel.py
+      - name: Cargar sitio en Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publicar sitio
+        id: deployment
+        uses: actions/deploy-pages@v4
