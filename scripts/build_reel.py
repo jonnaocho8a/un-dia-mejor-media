@@ -13,11 +13,11 @@ for folder in (SITE, VIDEO_DIR, FRAMES):
 
 # Banco editorial propio. Mensajes prácticos y originales, sin reutilizar contenido ajeno.
 IDEAS = [
-    ("UN DÍA A LA VEZ", "No necesitas resolver toda tu vida hoy. Elige una tarea pequeña, hazla bien y permite que ese avance te recuerde que sí puedes seguir.", "¿Qué pequeño paso vas a dar hoy?"),
-    ("TU ESFUERZO CUENTA", "Hay días en los que avanzar no se nota. Cada intento, cada aprendizaje y cada decisión responsable construyen algo que mañana puede abrirte nuevas oportunidades.", "Guarda este mensaje para recordarlo."),
-    ("VUELVE A INTENTARLO", "Un tropiezo no borra lo que has aprendido. Descansa, revisa qué puedes mejorar y vuelve a intentarlo con una idea más clara.", "Compártelo con alguien que lo necesite."),
-    ("NO TE COMPARES", "Cada persona lleva un ritmo distinto. En lugar de medir tu camino con el de alguien más, reconoce cuánto has aprendido y qué puedes hacer mejor desde hoy.", "¿Qué has aprendido últimamente?"),
-    ("EMPIEZA CON LO QUE TIENES", "No siempre llegan las condiciones perfectas. A veces el cambio empieza con los recursos que ya tienes, una decisión concreta y constancia para dar el siguiente paso.", "Escribe tu próximo paso.")
+    ("UN DÍA A LA VEZ", "No necesitas resolver toda tu vida hoy. A veces basta con ordenar una pendiente, hacer esa llamada que has postergado o terminar una tarea pequeña. Cuando concentras tu energía en el paso que sí puedes dar, recuperas claridad y avanzas sin exigirte tener todas las respuestas.", "¿Qué pequeño paso vas a dar hoy?"),
+    ("TU ESFUERZO CUENTA", "Hay días en los que parece que nada cambia, pero aprender algo nuevo, cumplir una responsabilidad o volver a intentarlo también es avanzar. No midas tu progreso solamente por los resultados visibles. Reconoce el trabajo que estás haciendo y sigue construyendo con paciencia.", "Guarda este mensaje para recordarlo."),
+    ("VUELVE A INTENTARLO", "Un tropiezo no borra lo que has aprendido ni define todo lo que puedes lograr. Date un momento para respirar, identifica qué puedes mejorar y cambia lo que no funcionó. No se trata de repetir lo mismo, sino de volver con más experiencia y una idea más clara.", "Compártelo con alguien que lo necesite."),
+    ("NO TE COMPARES", "Cada persona lleva una historia y un ritmo diferente. Comparar tu proceso con el resultado de alguien más puede hacerte olvidar lo que ya has superado. Mira tus propios avances, aprende de tus errores y elige una acción concreta que te acerque a tus metas.", "¿Qué has aprendido últimamente?"),
+    ("EMPIEZA CON LO QUE TIENES", "No siempre llegan las condiciones perfectas para comenzar. Revisa qué recursos, conocimientos y oportunidades tienes hoy, aunque parezcan pequeños. Da un primer paso realista, aprende durante el camino y ajusta tu estrategia. La constancia puede convertir una acción sencilla en un cambio importante.", "Escribe tu próximo paso.")
 ]
 
 now = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=-6)))
