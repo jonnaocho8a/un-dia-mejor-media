@@ -11,7 +11,7 @@ FRAMES = SITE / "frames"
 for folder in (SITE, VIDEO_DIR, FRAMES):
     folder.mkdir(parents=True, exist_ok=True)
 
-# Banco editorial propio. Mensajes prácticos y originales, sin reutilizar contenido ajeno.
+# Banco editorial propio. Mensajes prácticos y originales, sin reutilizar contenido ajeno. Build diario verificable.
 IDEAS = [
     ("UN DÍA A LA VEZ", "No necesitas resolver toda tu vida hoy. A veces basta con ordenar una pendiente, hacer esa llamada que has postergado o terminar una tarea pequeña. Cuando concentras tu energía en el paso que sí puedes dar, recuperas claridad y avanzas sin exigirte tener todas las respuestas.", "¿Qué pequeño paso vas a dar hoy?"),
     ("TU ESFUERZO CUENTA", "Hay días en los que parece que nada cambia, pero aprender algo nuevo, cumplir una responsabilidad o volver a intentarlo también es avanzar. No midas tu progreso solamente por los resultados visibles. Reconoce el trabajo que estás haciendo y sigue construyendo con paciencia.", "Guarda este mensaje para recordarlo."),
