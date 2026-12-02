@@ -1,10 +1,9 @@
 {
   "date": "20261202",
-  "title": "TU ESFUERZO CUENTA",
-  "caption": "Tu Esfuerzo Cuenta\n\nHay días en los que parece que nada cambia, pero aprender algo nuevo, cumplir una responsabilidad o volver a intentarlo también es avanzar. No midas tu progreso solamente por los resultados visibles. Reconoce el trabajo que estás haciendo y sigue construyendo con paciencia.\n\nGuarda este mensaje para recordarlo.\n\n#UnDiaMejor #Motivacion #ElSalvador",
-  "video": "videos/un-dia-mejor-20261202.mp4",
-  "status": "GENERATED_NOT_SCHEDULED",
-  "duration_seconds": 18.9,
-  "format": "1080x1920",
-  "subtitles": "subtitles.srt"
+  "title": "Material rechazado — formato incorrecto",
+  "caption": "",
+  "video": "",
+  "status": "REJECTED_WRONG_FORMAT",
+  "content_type": "NOT_CLIPPING",
+  "reason": "El archivo anterior era una tarjeta de frase con voz sintética; no es clipping. No programar ni publicar."
 }
