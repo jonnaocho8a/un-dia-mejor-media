@@ -1,4 +1,4 @@
-name: Producir Reel diario
+name: Producir Reel diario — Clipping autorizado
 
 on:
   workflow_dispatch:
@@ -7,6 +7,7 @@ on:
     paths:
       - "scripts/build_reel.py"
       - ".github/workflows/producir-reel.yml"
+      - "authorized_clips/**"
   schedule:
     # 07:00 America/El_Salvador = 13:00 UTC
     - cron: "0 13 * * *"
@@ -21,17 +22,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Install dependencies
+      - name: Install FFmpeg
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
-          python -m pip install --upgrade pip
-          pip install pillow
+          sudo apt-get install -y ffmpeg
 
-      - name: Run build script
+      - name: Build authorized clipping
+        id: build
         run: python scripts/build_reel.py
 
       - name: Deploy to gh-pages
+        if: steps.build.outputs.ready == 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
