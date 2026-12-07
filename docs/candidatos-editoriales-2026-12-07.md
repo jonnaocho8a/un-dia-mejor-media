@@ -36,3 +36,11 @@ No se encontró en esta búsqueda un clip concreto salvadoreño con licencia CC 
 - Metricool marca Un dia mejor (blogId 8465927): consulta 7–14 dic. devolvió lista vacía de publicaciones programadas.
 - No se programó ni publicó ningún Reel.
 - Meta Content Monetization y Stars: no verificadas; no hay evidencia del panel privado en esta ejecución.
+
+
+## Métricas consultadas en Metricool (30 nov.–7 dic. 2026)
+Datos disponibles para dos Reels anteriores de la página; no corresponden a clipping producido en esta ejecución:
+- Reel del 2 dic. “Un Día A La Vez”: 204 reproducciones, alcance 918, 1 like, tiempo total visto 4 segundos, promedio 0 segundos según los campos devueltos.
+- Reel del 30 nov. “CR-0VA1K0”: 21 reproducciones, alcance 182, 0 likes, tiempo total visto 8 segundos, promedio 0 segundos.
+- Metricool no devolvió acciones adicionales en estos registros.
+- La consulta de publicaciones programadas para el 7–14 dic. devolvió lista vacía.
