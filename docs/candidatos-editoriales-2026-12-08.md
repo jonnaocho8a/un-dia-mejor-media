@@ -33,3 +33,8 @@ Se exploró búsqueda de recursos audiovisuales Creative Commons para uso comerc
 - Content Monetization y Stars: no verificados; no se tuvo evidencia del panel privado de Meta.
 - Clips editados: 0. MP4 listos: 0. Programados: 0. Publicados: 0.
 - Gasto: USD 0.
+
+## Evidencia de ejecución de GitHub Actions (8 dic. 2026)
+- Ejecución #15: https://github.com/jonnaocho8a/un-dia-mejor-media/actions/runs/48078628366
+- El job terminó técnicamente con conclusión `success`, pero el paso `Build authorized clipping` imprimió: `BLOCKED: No existe authorized_clips/clip.mp4. Se requiere un video fuente autorizado.`
+- El paso `Deploy to gh-pages` fue omitido. Por tanto, no hubo MP4 ni despliegue de video. Un estado verde de Actions no equivale a producción completada.
