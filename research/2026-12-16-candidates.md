@@ -6,6 +6,11 @@ Estado de producción al cierre: 0 MP4 editados/validados; 0 publicaciones progr
 Derechos: no se confirmó permiso comercial para ninguno de los candidatos. Categoría 2 = material público investigable, con riesgo de derechos/plataforma pendiente; no equivale a autorización.
 Originalidad Meta: todos requieren transformación editorial sustancial; un recorte, subtítulos, logo, zoom o cambio de formato por sí solos no bastan.
 
+## Contactos públicos identificados (no contactados)
+
+- La Tribu FM: info@latribu.fm; teléfono de estudio +503 2264-7999; sitio https://latribu.fm/.
+- Westcol: el directorio público del canal muestra el contacto comercial westcol@spoonmg.com; confirmar que siga vigente antes de usarlo. No se envió mensaje.
+
 ## Candidatos
 
 | # | Tema / pieza fuente | Fuente pública | Fecha y duración | Momento candidato | Relevancia / gancho | Transformación editorial posible | Derechos |
