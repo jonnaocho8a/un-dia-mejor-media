@@ -27,28 +27,28 @@ def run(cmd):
 # Fail closed: never fabricate a clip, narration, quote card, or placeholder Reel.
 if not SOURCE.is_file():
     block("No existe authorized_clips/clip.mp4. Se requiere un video fuente autorizado.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 if not MANIFEST.is_file():
     block("Falta authorized_clips/clip.json con los datos de derechos y edición.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 try:
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
 except Exception as exc:
     block(f"clip.json no es JSON válido: {exc}")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 required = ["rights_holder", "permission_reference", "source_url", "caption", "editorial_context"]
 missing = [key for key in required if not str(data.get(key, "")).strip()]
 if missing:
     block("Faltan campos obligatorios en clip.json: " + ", ".join(missing))
-    raise SystemExit(0)
+    raise SystemExit(1)
 if data.get("commercial_use_authorized") is not True:
     block("No hay autorización comercial expresa registrada. No se procesa ni publica.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 if not str(data["source_url"]).startswith("https://"):
     block("source_url debe ser HTTPS.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 start = float(data.get("start_seconds", 0))
 probe = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(SOURCE)])
@@ -56,17 +56,17 @@ source_duration = float(probe.stdout.strip())
 end = float(data.get("end_seconds", source_duration))
 if start < 0 or end <= start or end > source_duration + 0.05:
     block("El rango start_seconds/end_seconds no es válido para el video fuente.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 clip_duration = end - start
 if clip_duration < 10 or clip_duration > 90:
     block(f"Duración no válida ({clip_duration:.1f}s). El clip debe durar entre 10 y 90 segundos.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 # Require original source audio; do not add synthetic narration or horror-like TTS.
 audio = run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", str(SOURCE)])
 if not audio.stdout.strip():
     block("El video fuente no contiene audio original. No se añade voz artificial.")
-    raise SystemExit(0)
+    raise SystemExit(1)
 
 now = datetime.now(TZ)
 date_key = now.strftime("%Y%m%d")
