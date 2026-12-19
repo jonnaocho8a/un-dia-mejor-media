@@ -42,5 +42,5 @@ La edición debe añadir contexto, verificación, análisis o narrativa sustanci
 - Westcol en Kick: https://kick.com/westcol
 - La Taquilla con René Franco: https://www.radioselsalvador.org/podcasts/la-taquilla-con-rene-franco
 - La Entrevista con Diana Verónica y Tony: https://www.radioselsalvador.org/podcasts/la-entrevista-con-diana-veronica-y-tony
-- Elena Villatoro / Sin filtros: https://elenavillatorosv.com/
+- Lado B con Bruch / Apple Podcasts: https://podcasts.apple.com/sv/podcast/lado-b-con-bruch/id1794665227
 - Radio YSUCA, video del 18 dic.: https://www.youtube.com/watch?v=NsCFv6jolc0
